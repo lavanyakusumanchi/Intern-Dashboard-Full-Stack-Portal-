@@ -1,0 +1,20 @@
+
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.card {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  margin: 0 auto;
+  background: #f9f9f9;
+}
+
+ul {
+  text-align: left;
+  margin-left: 50px;
+}
